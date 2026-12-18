@@ -51,3 +51,11 @@
 字体由程序化合成，非逐字 AI 生成。构建脚本见 `sources/`，流程：
 1. 渲染基座字形 → 2. 按参考笔形统计加粗/飞白/边缘毛糙（F3 参数：ksz=11, dry=1.25, ragged=1.3）
    → 3. vtracer 描摹（白色镂空路径反转为准） → 4. fontTools 合成 TTF → 5. 按命名规范改写 name 表。
+
+
+## 下载（GitHub Release）
+
+- 全库 TTF（6762 字，95MB）：https://github.com/GJH15344405335/gongxifacai-wuxia-font/releases/download/v1.0.0/GongXiFaCaiWuxia-Regular.ttf
+- 常用字子集 TTF（3757 字，52MB）：https://github.com/GJH15344405335/gongxifacai-wuxia-font/releases/download/v1.0.0/GongXiFaCaiWuxia-Regular-Subset.ttf
+- 网页 WOFF2（12MB）：https://github.com/GJH15344405335/gongxifacai-wuxia-font/releases/download/v1.0.0/GongXiFaCaiWuxia-Regular-Subset.woff2
+
