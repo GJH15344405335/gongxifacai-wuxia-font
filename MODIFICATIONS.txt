@@ -1,0 +1,28 @@
+衍生字体修改说明 / Derivative Font Modification Notice
+=========================================================
+
+基座字体 / Base font:
+  演示夏行楷 (Slidexiaxing-Regular.ttf)
+  Copyright 2019-2020 The SlideFont Project Authors
+  https://www.maoken.com/authorhome?u=Keynote研究所
+  License: SIL Open Font License 1.1
+
+衍生字体 / Derivative:
+  龚禧发财武侠体 (GongXiFaCaiWuxia)
+  Derivative author: 龚禧发财
+  Version 1.000 (F3)
+  License: SIL Open Font License 1.1
+
+修改内容 / Changes made:
+  1. 字体家族名、完整名、PostScript 名全部更换为中文「龚禧发财武侠体」/
+     `GongXiFaCaiWuxia-Regular`，未使用原字体的保留字体名称（RFN）。
+     name 表使用 Windows Unicode (BMP) 字段呈现中文显示名。
+  2. 对全部 6762 个汉字字形做程序化风格合成：
+     - 按参考字形的笔画宽度比加粗笔画；
+     - 沿笔画走向生成成片飞白（聚簇顺向纹理）；
+     - 边缘做轻微毛糙处理；
+     - 参数 F3: ksz=11, dry=1.25, ragged=1.3。
+  3. 字形经二值描摹（vtracer 1.0.0）与路径方向修正后重新合成 TTF。
+  4. 未提供原字体的专有/限制性授权版本；衍生版仅以 OFL-1.1 发布。
+
+依据 SIL OFL 1.1 第 2、3、4 条，衍生版本沿用同一协议发布，并保留原版权声明与授权全文。
