@@ -1,0 +1,45 @@
+【猫啃网投稿文案 · 龚禧发财武侠体】
+
+发送渠道（三选一，站长本人回复过的方式）：
+- 微信：NoviceHou
+- QQ：179383817
+- 邮箱：novicehou@163.com
+- 也可在官网留言页提交：https://www.maoken.com/messages
+
+发送前必填：把下面【官方链接】里的 <仓库地址> 换成真实 GitHub 仓库地址
+（仓库建好并推送后才有，例如 https://github.com/GJH15344405335/gongxifacai-wuxia-font）
+
+------------------------------------------------------------
+投稿内容（复制以下全部）：
+
+字体名称：龚禧发财武侠体（GongXiFaCaiWuxia）
+字符覆盖：6762 字（GB2312 一级+二级基本覆盖）
+字体授权：SIL Open Font License 1.1（OFL-1.1），个人及商业均可免费使用，
+          但不得单独出售字体文件。
+字体作者 / 衍生作者：龚禧发财 <61909570@qq.com>
+基座字体：演示夏行楷 Slidexiaxing-Regular.ttf（SIL OFL 1.1），已改名。
+          经程序合成加入枯笔飞白风格，未使用 AI 生成字形。
+改动说明：详见 MODIFICATIONS.txt；授权全文见 OFL.txt / OFL_ZHS.txt。
+提供格式：TTF（全库 6762 字）、TTF 子集（常用 3757 字）、WOFF2（网页用）。
+官方链接：<仓库地址>
+授权协议：<仓库地址>/blob/main/OFL.txt
+演示样张：<仓库地址>/blob/main/docs/对外演示样张.png
+
+感谢审核。
+
+------------------------------------------------------------
+附：投稿时建议一并发送的文件（打包成 zip 或给仓库链接即可）
+- GongXiFaCaiWuxia-Regular.ttf（全库）
+- GongXiFaCaiWuxia-Regular-Subset.woff2（网页用）
+- OFL.txt / OFL_ZHS.txt
+- README.md / MODIFICATIONS.txt / AUTHORS.txt
+- docs/对外演示样张.png
+
+------------------------------------------------------------
+注意（不确定项，需你确认）：
+1. 官网有用户留言称「猫啃网似乎不收录开发者字体，可以试试 zsft」，
+   但站内也确实收录了大量 GitHub 开源字体（如精简像素体、Rudy Ai 等），
+   实际是否收录本站字体以编辑回复为准。
+2. 猫啃网没有公开的统一投稿表单，以上联系方式来自官网留言页站长公开回复，
+   若失效请以官网最新公告为准。
+3. 备选收录平台：ZSFT 字体站 https://fonts.zeoseven.com/
