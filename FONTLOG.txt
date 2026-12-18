@@ -1,0 +1,17 @@
+FONTLOG for 龚禧发财武侠体 (GongXiFaCaiWuxia)
+================================================
+
+[2026-12-18] Version 1.000 (F3)
+  - Initial release.
+  - Derivative author: 龚禧发财.
+  - Derived from Slidexiaxing-Regular.ttf (The SlideFont Project, SIL OFL 1.1).
+  - Renamed: family name 龚禧发财武侠体, PostScript name GongXiFaCaiWuxia-Regular.
+    No Reserved Font Name from the base font is used.
+  - Programmatic style synthesis: stroke thickening, clustered dry-brush streaks,
+    ragged edges (F3 parameters: ksz=11, dry=1.25, ragged=1.3).
+  - Glyph tracing via vtracer 1.0.0; white counter paths reversed to preserve
+    interior cutouts in TrueType outlines.
+  - Coverage: 6762 glyphs (GB2312 CJK range), UPM 1000.
+  - Files: full TTF (GongXiFaCaiWuxia-Regular.ttf), common-character subset
+    (3757 glyphs) TTF and WOFF2.
+  - Licensed under SIL OFL 1.1, as required by the base font license.
